@@ -1,0 +1,17 @@
+[
+ {"entity":"Example Payments","key":"access_review","artifact_id":"EV-001","date":"2026-12-10","result":true},
+ {"entity":"Example Payments","key":"mfa","artifact_id":"EV-002","date":"2026-12-20","result":false},
+ {"entity":"Example Payments","key":"logging","artifact_id":"EV-003","date":"2026-12-19","result":true},
+ {"entity":"Example Payments","key":"recovery_test","artifact_id":"EV-004","date":"2026-08-01","result":true},
+ {"entity":"Example Payments","key":"incident_plan","artifact_id":"EV-005","date":"2026-09-21","result":true},
+ {"entity":"Example Payments","key":"ai_inventory","artifact_id":"EV-006","date":"2026-12-18","result":true},
+ {"entity":"Example Payments","key":"ai_risk_review","artifact_id":"EV-007","date":"2026-12-19","result":false},
+ {"entity":"Example Marketplace","key":"access_review","artifact_id":"EV-008","date":"2026-11-15","result":true},
+ {"entity":"Example Marketplace","key":"mfa","artifact_id":"EV-009","date":"2026-12-23","result":true},
+ {"entity":"Example Marketplace","key":"logging","artifact_id":"EV-010","date":"2026-12-24","result":true},
+ {"entity":"Example Marketplace","key":"recovery_test","artifact_id":"EV-011","date":"2026-12-09","result":true},
+ {"entity":"Example Marketplace","key":"incident_plan","artifact_id":"EV-012","date":"2026-01-15","result":true},
+ {"entity":"Example Marketplace","key":"ai_inventory","artifact_id":"EV-013","date":"2026-12-19","result":true},
+ {"entity":"Example Marketplace","key":"ai_risk_review","artifact_id":"EV-014","date":"2026-12-21","result":true},
+ {"entity":"Example Marketplace","key":"vendor_review","artifact_id":"EV-015","date":"2025-11-01","result":true}
+]

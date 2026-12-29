@@ -1,0 +1,13 @@
+{
+  "as_of": "2026-12-28",
+  "tests": 16,
+  "passing": 11,
+  "gap_count": 5,
+  "status_counts": {
+    "PASS": 11,
+    "FAILED": 2,
+    "STALE": 2,
+    "MISSING": 1
+  },
+  "pass_rate": 68.8
+}
