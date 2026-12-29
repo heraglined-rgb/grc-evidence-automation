@@ -1,0 +1,3 @@
+system_id,entity,use_case,owner,data_classification,risk_tier,impact_assessment,approved_for_use
+AI-001,Example Payments,Internal document summarization,AI governance,Internal,Moderate,Pending,No
+AI-002,Example Marketplace,Support article drafting,Content operations,Public,Low,Complete,Yes

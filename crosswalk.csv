@@ -1,0 +1,21 @@
+control_id,framework,theme
+CC-001,NIST CSF 2.0,Identity management and access control
+CC-001,ISO/IEC 27001:2022,Information security access governance
+CC-001,SOC 2,Logical access
+CC-002,NIST CSF 2.0,Identity management and access control
+CC-002,PCI DSS v4.0.1,Authentication and access
+CC-003,NIST CSF 2.0,Monitoring
+CC-003,SOC 2,Security monitoring
+CC-003,DORA,ICT risk monitoring
+CC-004,NIST CSF 2.0,Recovery
+CC-004,ISO/IEC 27001:2022,Information security continuity
+CC-004,DORA,ICT resilience and recovery
+CC-005,NIST CSF 2.0,Response management
+CC-005,NIS2,Incident handling
+CC-005,NYDFS Part 500,Incident response
+CC-006,NIST AI RMF 1.0,Govern and Map
+CC-006,ISO/IEC 42001:2023,AI system governance
+CC-007,NIST AI RMF 1.0,Map and Manage
+CC-007,ISO/IEC 42001:2023,AI risk management
+CC-008,NIST CSF 2.0,Supply chain risk governance
+CC-008,ISO/IEC 27001:2022,Supplier information security

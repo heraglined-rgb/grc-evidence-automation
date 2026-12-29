@@ -1,0 +1,9 @@
+control_id,control_name,evidence_key,max_age_days,risk,owner,remediation
+CC-001,Privileged access reviewed,access_review,90,High,Identity team,Complete review and document exceptions
+CC-002,Multifactor authentication enforced,mfa,30,High,Identity team,Resolve accounts without MFA
+CC-003,Security logging monitored,logging,30,High,Security operations,Enable monitoring and document verification
+CC-004,Backup recovery tested,recovery_test,90,High,Infrastructure,Run recovery test and retain results
+CC-005,Incident response procedure reviewed,incident_plan,365,Medium,Security operations,Review and approve response procedure
+CC-006,AI systems inventoried,ai_inventory,90,High,AI governance,Assign owners and complete system inventory
+CC-007,AI risk assessment approved,ai_risk_review,90,High,AI governance,Complete risk and impact assessment and obtain approval
+CC-008,Vendor security review completed,vendor_review,365,Medium,Third-party risk,Obtain current vendor review

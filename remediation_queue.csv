@@ -1,0 +1,6 @@
+entity,control_id,control_name,status,reason,risk,owner,artifact_id,evidence_date,record_sha256,remediation
+Example Payments,CC-002,Multifactor authentication enforced,FAILED,Evidence indicates the test failed,High,Identity team,EV-002,2026-12-20,6acf98cc374e55c8d7c0dce957ab190aee51c26dbb5d9020021f24868d9d1a3e,Resolve accounts without MFA
+Example Payments,CC-004,Backup recovery tested,STALE,Evidence is 149 days old,High,Infrastructure,EV-004,2026-08-01,130a2f5e947a865b07db3120755668e4b5edb5d68c9a467818afffde2d12e272,Run recovery test and retain results
+Example Payments,CC-007,AI risk assessment approved,FAILED,Evidence indicates the test failed,High,AI governance,EV-007,2026-12-19,281337da165c60e583d850ad066ba04799269033620ed6cd7c7351f5c3b2cd05,Complete risk and impact assessment and obtain approval
+Example Marketplace,CC-008,Vendor security review completed,STALE,Evidence is 422 days old,Medium,Third-party risk,EV-015,2025-11-01,ceca52b2c29810a16dd51dec8cadcca6b350d7b00ee053ed966354ba13d15628,Obtain current vendor review
+Example Payments,CC-008,Vendor security review completed,MISSING,Required evidence was not supplied,Medium,Third-party risk,,,,Obtain current vendor review
